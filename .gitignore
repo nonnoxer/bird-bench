@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+*.env
+
+# Upstream benchmark repo (cloned separately)
+BIRD-CRITIC-1/
+
+# Local data and run outputs
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+
+# Local GGUF model weights
+llama-cpp/models/
